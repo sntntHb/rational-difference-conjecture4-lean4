@@ -1,6 +1,6 @@
 # Formal Resolution of Conjecture 4 of Ladas, Lugo, and Palladino (2012)
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5018](https://img.shields.io/badge/unsolved--science-PR%20%235018-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5018)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5018](https://img.shields.io/badge/unsolved--science-PR%20%235018-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5018) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543073.svg)](https://doi.org/10.5281/zenodo.25543073)
 
 This directory contains a complete, standalone, machine-checked proof in pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) of **Conjecture 4 (p. 314)** from:
 
@@ -41,3 +41,9 @@ lean Conjecture4.lean
 ```
 
 The final `#print axioms Conjecture4.conjecture4_ladas_lugo_palladino_2012` command confirms that the proof depends exclusively on standard Lean 4 axioms (`[propext, Classical.choice, Quot.sound]`).
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543073](https://doi.org/10.5281/zenodo.25543073)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543072](https://doi.org/10.5281/zenodo.25543072)
+- **Zenodo Record:** https://zenodo.org/record/25543073

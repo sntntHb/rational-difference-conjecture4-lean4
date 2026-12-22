@@ -1,0 +1,27 @@
+{
+  "title": "Global Attractivity for the General Second-Order Rational Difference Equation: Proof of Conjecture 4 of Ladas, Lugo, and Palladino (Lean 4)",
+  "description": "<p>This work provides a complete formal proof of Conjecture 4 (p. 314) from G. Ladas, G. Lugo, and F. J. Palladino, <em>Open problems and conjectures on rational systems in three dimensions</em>, <em>Sarajevo Journal of Mathematics</em>, Vol. 8 (21), No. 2 (2012), pp. 311–321, DOI <code>10.5644/SJM.08.2.11</code> (originally posed by Kulenović and Ladas in 2001). The conjecture concerns the general second-order rational difference equation z_(n+1) = (α + βzₙ + γz_(n−1)) / (A + Bzₙ + Cz_(n−1)) with nonnegative parameters α, β, γ, A, B ≥ 0 and C &gt; 0, asking whether local asymptotic stability of an equilibrium point z̄ ≥ 0 (with A + Bz̄ + Cz̄ &gt; 0) implies that z̄ is a global attractor of all positive solutions.</p><p>We prove the conjecture in full generality in theorem <code>Conjecture4.conjecture4_ladas_lugo_palladino_2012</code>, formalized over any complete Archimedean ordered field with square roots (<code>RealField R</code>, capturing ℝ). Specifically, for any α, β, γ, A, B ≥ 0, C &gt; 0, and equilibrium z̄ ≥ 0 satisfying A + Bz̄ + Cz̄ &gt; 0, we prove that every positive solution converges to z̄. In fact, the formalized theorem establishes global attractivity under the strictly weaker topological hypothesis that z̄ is locally attractive on positive orbits near z̄, which is immediately implied by local asymptotic stability.</p><p>The proof is machine-checked in <code>Conjecture4.lean</code> (11,258 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) formalization depending strictly on the standard Lean axioms <code>[propext, Classical.choice, Quot.sound]</code>. A portable stdlib-only Python script (<code>verify_all.py</code>) performs static audits, numerical checks, and live Lean 4 compilation and axiom verification. Source files are archived at https://github.com/sntntHb/rational-difference-conjecture4-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "rational difference equations",
+    "global attractivity",
+    "discrete dynamical systems",
+    "local asymptotic stability",
+    "Kulenovic-Ladas conjectures"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5644/SJM.08.2.11",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
